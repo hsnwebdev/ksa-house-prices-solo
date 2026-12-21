@@ -1,0 +1,22 @@
+# ---------- Data: never committed ----------
+# The whole data folder (raw downloads and cleaned files).
+# Too large for GitHub, and the licence wants it downloaded from the source.
+data/
+
+# Any parquet file, wherever it is saved (* means "any name").
+*.parquet
+
+# Any CSV file, wherever it is saved.
+*.csv
+
+# ---------- Notebook and Mac leftovers ----------
+# Jupyter's automatic backup copies of your notebooks.
+.ipynb_checkpoints/
+
+# Files Python creates by itself when it runs your code.
+__pycache__/
+
+# Hidden file the Mac adds to folders to remember view settings.
+.DS_Store
+# VS Code editor settings (personal, not part of the project).
+.vscode/

@@ -18,3 +18,7 @@ Predicting residential sale prices in Jeddah and Makkah from location, size and 
 ## Status
 
 **Work in progress. Full results, method and limitations will be added at the end of the project.**
+
+##Source
+
+**sales data from the Saudi Ministry of Justice via the Saudi Open Data Portal, under the KSA Open Data License, downloaded from that GitHub copy.**
